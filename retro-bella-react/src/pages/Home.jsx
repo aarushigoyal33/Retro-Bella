@@ -16,7 +16,7 @@ export default function Home() {
       </div>
       <section className="hero">
         <video autoPlay muted loop playsInline poster="">
-          <source src="/Images/bgvideo.mp4" />
+          <source src="/Images/images/bgvideo.mp4" />
         </video>
         <div className="veil"></div>
         <div className="hero-content">
@@ -56,31 +56,31 @@ export default function Home() {
         <div className="stl-collage">
           <Link to="/shop?category=quiet-luxury" className="stl-card stl-card--luxury" aria-label="Shop Quiet Luxury looks">
             <div className="stl-media">
-              <img src="/Images/luxury.png" width="692" height="839" loading="lazy" alt="Model in a black polka-dot dress and sunglasses on a wooden boat, Quiet Luxury look" />
+              <img src="/Images/images/luxury.png" width="692" height="839" loading="lazy" alt="Model in a black polka-dot dress and sunglasses on a wooden boat, Quiet Luxury look" />
             </div>
             <span className="stl-pill">Quiet Luxury <span className="stl-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span></span>
           </Link>
           <Link to="/shop?category=party-wear" className="stl-card stl-card--party" aria-label="Shop Party Girl looks">
             <div className="stl-media">
-              <img src="/Images/party.png" width="666" height="910" loading="lazy" alt="Model in a purple sequin strapless mini dress, Party Girl look" />
+              <img src="/Images/images/party.png" width="666" height="910" loading="lazy" alt="Model in a purple sequin strapless mini dress, Party Girl look" />
             </div>
             <span className="stl-pill">Party Girl <span className="stl-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span></span>
           </Link>
           <Link to="/shop?category=street-style" className="stl-card stl-card--street" aria-label="Shop Street Style looks">
             <div className="stl-media">
-              <img src="/Images/street.png" width="800" height="800" loading="lazy" alt="Model wearing a relaxed knit shirt and casual tee, Street Style look" />
+              <img src="/Images/images/street.png" width="800" height="800" loading="lazy" alt="Model wearing a relaxed knit shirt and casual tee, Street Style look" />
             </div>
             <span className="stl-pill">Street Style <span className="stl-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span></span>
           </Link>
           <Link to="/shop?category=retro-glam" className="stl-card stl-card--retro" aria-label="Shop Retro Glam looks">
             <div className="stl-media">
-              <img src="/Images/retro.png" width="516" height="914" loading="lazy" alt="Model in a shearling-trim coat and sunglasses on a Paris street, Retro Glam look" />
+              <img src="/Images/images/retro.png" width="516" height="914" loading="lazy" alt="Model in a shearling-trim coat and sunglasses on a Paris street, Retro Glam look" />
             </div>
             <span className="stl-pill">Retro Glam <span className="stl-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span></span>
           </Link>
           <Link to="/shop?category=everyday-chic" className="stl-card stl-card--everyday" aria-label="Shop Everyday Chic looks">
             <div className="stl-media">
-              <img src="/Images/everyday.png" width="610" height="918" loading="lazy" alt="Model in a navy sweater, white shirt and wide-leg jeans holding a coffee, Everyday Chic look" />
+              <img src="/Images/images/everyday.png" width="610" height="918" loading="lazy" alt="Model in a navy sweater, white shirt and wide-leg jeans holding a coffee, Everyday Chic look" />
             </div>
             <span className="stl-pill">Everyday Chic <span className="stl-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span></span>
           </Link>
@@ -102,7 +102,7 @@ export default function Home() {
         </div>
         <div className="category-strip reveal">
           <div className="cat-panel" style={{ '--c1': '#F7ECE4', '--c2': '#C9998C' }} data-index="01">
-            <div className="swatch"><img src="/Images/women.png" alt="Women" /></div>
+            <div className="swatch"><img src="/Images/images/women.png" alt="Women" /></div>
             <div className="panel-veil"></div>
             <div className="panel-label">
               <span className="num">01</span>
@@ -116,7 +116,7 @@ export default function Home() {
             </div>
           </div>
           <div className="cat-panel" style={{ '--c1': '#B37868', '--c2': '#4D0909' }} data-index="02">
-            <div className="swatch"><img src="/Images/men.jpg" alt="Men" /></div>
+            <div className="swatch"><img src="/Images/images/men.jpg" alt="Men" /></div>
             <div className="panel-veil"></div>
             <div className="panel-label">
               <span className="num">02</span>
@@ -130,7 +130,7 @@ export default function Home() {
             </div>
           </div>
           <div className="cat-panel" style={{ '--c1': '#F7ECE4', '--c2': '#E4CFC2' }} data-index="03">
-            <div className="swatch"><img src="/Images/bag.jpg" alt="Bags" /></div>
+            <div className="swatch"><img src="/Images/images/bag.jpg" alt="Bags" /></div>
             <div className="panel-veil"></div>
             <div className="panel-label">
               <span className="num">03</span>
@@ -144,7 +144,7 @@ export default function Home() {
             </div>
           </div>
           <div className="cat-panel" style={{ '--c1': '#F2E3D8', '--c2': '#E4CFC2' }} data-index="04">
-            <div className="swatch"><img src="/Images/dresses.png" alt="Dresses" /></div>
+            <div className="swatch"><img src="/Images/images/dresses.png" alt="Dresses" /></div>
             <div className="panel-veil"></div>
             <div className="panel-label">
               <span className="num">04</span>
@@ -158,7 +158,7 @@ export default function Home() {
             </div>
           </div>
       <div className="cat-panel" style={{ '--c1': '#C9998C', '--c2': '#4D0909' }} data-index="05">
-            <div className="swatch"><img src="/Images/shoe.jpg" alt="Footwear" /></div>
+            <div className="swatch"><img src="/Images/images/shoe.jpg" alt="Footwear" /></div>
             <div className="panel-veil"></div>
             <div className="panel-label">
               <span className="num">05</span>
@@ -178,13 +178,13 @@ export default function Home() {
           <div className="spotlight-img">
             <div className="photo-stack">
               <div className="photo-card card-back">
-                <img src="/Images/lookbook4.jpeg" alt="" />
+                <img src="/Images/images/lookbook4.jpeg" alt="" />
               </div>
               <div className="photo-card card-mid">
-                <img src="/Images/lookbook1.jpeg" alt="" />
+                <img src="/Images/images/lookbook1.jpeg" alt="" />
               </div>
               <div className="photo-card card-front">
-                <img src="/Images/slide1.png" alt="The Copper Trench" />
+                <img src="/Images/images/slide1.png" alt="The Copper Trench" />
                 <span className="photo-card-cap">The Icon — No. 001</span>
               </div>
             </div>
@@ -217,7 +217,7 @@ export default function Home() {
           </Link>
         </div>
         <div className="editorial-block reveal">
-          <div className="img" data-cap="Editorial — I" style={{ '--c1': '#F2E3D8', '--c2': '#E4CFC2' }}><img src="/Images/editorial-1.jpg" alt="Editorial look I" /></div>
+          <div className="img" data-cap="Editorial — I" style={{ '--c1': '#F2E3D8', '--c2': '#E4CFC2' }}><img src="/Images/images/editorial-1.jpg" alt="Editorial look I" /></div>
           <div className="copy">
             <span className="label">01</span>
             <h2>Sunset Radiance</h2>
@@ -225,7 +225,7 @@ export default function Home() {
           </div>
         </div>
         <div className="editorial-block reverse reveal">
-          <div className="img" data-cap="Editorial — II" style={{ '--c1': '#C9998C', '--c2': '#4D0909' }}><img src="/Images/editorial-2.jpg" alt="Editorial look II" /></div>
+          <div className="img" data-cap="Editorial — II" style={{ '--c1': '#C9998C', '--c2': '#4D0909' }}><img src="/Images/images/editorial-2.jpg" alt="Editorial look II" /></div>
           <div className="copy">
             <span className="label">02</span>
             <h2>Timeless Bloom</h2>

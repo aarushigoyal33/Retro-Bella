@@ -35,7 +35,7 @@ export default function Login() {
     <div className="auth-wrap">
       <div className="auth-side">
         <Link to="/" className="logo" style={{ textDecoration: 'none', color: 'inherit' }}>RETRO <em>BELLA</em></Link>
-        <div className="auth-image"><img src="/Images/login.png" alt="Retro Bella — editorial portrait" /></div>
+        <div className="auth-image"><img src="/Images/images/login.png" alt="Retro Bella — editorial portrait" /></div>
         <span className="auth-foot">Est. 2016 — New York / Paris</span>
       </div>
 

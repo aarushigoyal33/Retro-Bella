@@ -60,7 +60,7 @@ export default function About() {
       </section>
       <div className="founder-block reveal">
         <div className="img" style={{ '--c1': '#C9998C', '--c2': '#4D0909' }}>
-          <img src="/Images/about2.jpeg" alt="Founder in the studio" />
+          <img src="/Images/images/about2.jpeg" alt="Founder in the studio" />
         </div>
         <div className="copy">
           <blockquote>"We started Retro Bella in a single room in the Garment District with three sewing machines and a stubborn idea: that quiet, well-made clothes could hold their own against anything louder."</blockquote>
@@ -118,9 +118,9 @@ export default function About() {
         </Link>
       </div>
       <div className="editorial-photo reveal">
-        <figure><img src="/Images/about4.png" alt="Retro Bella — editorial moment" /></figure>
-        <figure><img src="/Images/about3.png" alt="Retro Bella — editorial moment" /></figure>
-        <figure><img src="/Images/about5.png" alt="Retro Bella — editorial moment" /></figure>
+        <figure><img src="/Images/images/about4.png" alt="Retro Bella — editorial moment" /></figure>
+        <figure><img src="/Images/images/about3.png" alt="Retro Bella — editorial moment" /></figure>
+        <figure><img src="/Images/images/about5.png" alt="Retro Bella — editorial moment" /></figure>
       </div>
       {newsletter}
     </>
