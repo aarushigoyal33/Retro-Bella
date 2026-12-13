@@ -1,0 +1,1 @@
+Put your whole Images folder here (public/Images/...).

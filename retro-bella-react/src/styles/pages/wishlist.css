@@ -1,0 +1,77 @@
+/* scoped to the wishlist route (Layout adds .pg-wishlist) */
+
+  /* Wishlist page styles (kept here so the page works even without css/wishlist.css) */
+  .pg-wishlist .icon-btn .icon-svg{ width:19px; height:19px; }
+  .pg-wishlist .header-icons a[aria-label="Wishlist"]{ position:relative; }
+  .pg-wishlist .wishlist-badge{
+    position:absolute; top:3px; right:1px; min-width:17px; height:17px; padding:0 4px;
+    border-radius:999px; background:#e04470; color:#fff;
+    font:10px/17px Inter, sans-serif; text-align:center; display:none;
+  }
+  .pg-wishlist .wishlist-badge.show{ display:block; }
+
+  /* banner: same look as the Shop page */
+  .pg-wishlist .wishlist-banner{
+    position:relative; isolation:isolate; overflow:hidden;
+    padding:150px 5vw 110px;
+    background:#3a0808 url('/Images/bg.jpeg') center / cover no-repeat;
+  }
+  .pg-wishlist .wishlist-banner::before{
+    content:""; position:absolute; inset:0; z-index:-1;
+    background:linear-gradient(180deg, rgba(20,4,4,0.62), rgba(20,4,4,0.78));
+  }
+  .pg-wishlist .wishlist-banner, .pg-wishlist .wishlist-banner a, .pg-wishlist .wishlist-banner span, .pg-wishlist .wishlist-banner h1, .pg-wishlist .wishlist-banner p{ color:#fff !important; text-shadow:0 2px 10px rgba(0,0,0,0.6); }
+  .pg-wishlist .wishlist-banner .breadcrumb{ margin-bottom:28px; font-size:0.7rem; letter-spacing:0.14em; text-transform:uppercase; }
+  .pg-wishlist .wishlist-banner .eyebrow{ display:block; margin-bottom:14px; font-family:'Archivo Expanded', sans-serif; font-size:0.7rem; letter-spacing:0.18em; }
+  .pg-wishlist .wishlist-banner h1{ margin:0 0 16px; font-family:'Bodoni Moda', serif; font-weight:500; font-size:clamp(2.6rem, 6vw, 4.6rem); line-height:1.05; }
+  .pg-wishlist .wishlist-banner p{ max-width:34rem; margin:0; font-weight:300; line-height:1.6; }
+
+  .pg-wishlist .wishlist-main{ padding:0 20px 80px; }
+  .pg-wishlist .wishlist-toolbar{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; padding:36px 0 28px; }
+  .pg-wishlist #wishlistCount{ font-family:'Archivo Expanded', sans-serif; font-size:0.7rem; letter-spacing:0.1em; text-transform:uppercase; }
+  .pg-wishlist .continue-shopping{
+    color:var(--sangria); text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:3px;
+    font-family:'Archivo Expanded', sans-serif; font-size:0.7rem; letter-spacing:0.1em; text-transform:uppercase;
+  }
+
+  .pg-wishlist .wishlist-grid{ display:grid; grid-template-columns:1fr; gap:40px 28px; }
+  .pg-wishlist .wishlist-card{ display:flex; flex-direction:column; }
+  .pg-wishlist .wishlist-photo{ aspect-ratio:4 / 5; overflow:hidden; background:linear-gradient(160deg, var(--c1), var(--c2)); }
+  .pg-wishlist .wishlist-photo img{ display:block; width:100%; height:100%; object-fit:cover; }
+  .pg-wishlist .wishlist-photo img.fit-contain{ object-fit:contain; background:#fff; padding:12px; }
+  .pg-wishlist .wishlist-info{ display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:4px 12px; padding:16px 0 12px; }
+  .pg-wishlist .wishlist-category{ flex-basis:100%; font-size:0.65rem; letter-spacing:0.14em; text-transform:uppercase; opacity:0.6; }
+  .pg-wishlist .wishlist-info h2{ margin:0; font-family:'Bodoni Moda', serif; font-style:italic; font-weight:400; font-size:1.15rem; }
+  .pg-wishlist .wishlist-price{ font-family:'Bodoni Moda', serif; font-style:italic; }
+  .pg-wishlist .wishlist-actions{ display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:auto; }
+  .pg-wishlist .wishlist-add, .pg-wishlist .wishlist-buy{
+    min-height:44px; padding:12px 10px; cursor:pointer;
+    font-family:'Archivo Expanded', sans-serif; font-size:11px; letter-spacing:1.2px; text-transform:uppercase;
+    transition:background 0.25s ease, color 0.25s ease;
+  }
+  .pg-wishlist .wishlist-add{ background:#2c1010; color:#fff; border:1px solid #2c1010; }
+  .pg-wishlist .wishlist-add:hover{ background:var(--sangria); border-color:var(--sangria); }
+  .pg-wishlist .wishlist-buy{ background:none; color:var(--sangria); border:1px solid var(--sangria); }
+  .pg-wishlist .wishlist-buy:hover{ background:var(--sangria); color:var(--paper); }
+  .pg-wishlist .wishlist-remove{
+    grid-column:1 / -1; justify-self:start; background:none; border:0; border-bottom:1px solid var(--line);
+    padding:6px 0 3px; cursor:pointer; color:var(--sangria);
+    font-family:'Archivo Expanded', sans-serif; font-size:0.62rem; letter-spacing:0.1em; text-transform:uppercase;
+  }
+  .pg-wishlist .wishlist-add:focus-visible, .pg-wishlist .wishlist-buy:focus-visible, .pg-wishlist .wishlist-remove:focus-visible, .pg-wishlist .continue-shopping:focus-visible{
+    outline:2px solid var(--sangria); outline-offset:3px;
+  }
+
+  .pg-wishlist .wishlist-empty{ padding:70px 0; text-align:center; }
+  .pg-wishlist .wishlist-empty[hidden]{ display:none; }
+  .pg-wishlist .empty-heart{ font-size:3rem; color:var(--sangria); }
+  .pg-wishlist .wishlist-empty h2{ margin:10px 0; font-family:'Bodoni Moda', serif; font-weight:500; }
+  .pg-wishlist .wishlist-empty p{ margin:0 0 22px; opacity:0.7; }
+  .pg-wishlist .primary-link{
+    display:inline-block; padding:14px 28px; background:var(--sangria); color:var(--paper); text-decoration:none;
+    font-family:'Archivo Expanded', sans-serif; font-size:0.7rem; letter-spacing:0.1em; text-transform:uppercase;
+  }
+
+  @media (min-width:641px){ .pg-wishlist .wishlist-grid{ grid-template-columns:repeat(2, 1fr); } }
+  @media (min-width:901px){ .pg-wishlist .wishlist-main{ padding:0 40px 90px; } }
+  @media (min-width:981px){ .pg-wishlist .wishlist-grid{ grid-template-columns:repeat(4, 1fr); } }

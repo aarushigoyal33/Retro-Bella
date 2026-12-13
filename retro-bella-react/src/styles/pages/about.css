@@ -1,0 +1,127 @@
+/* scoped to the about route (Layout adds .pg-about) */
+
+  .pg-about .page-banner{
+    position:relative;
+    background-color:#1a0d0d;
+    background-image:linear-gradient(rgba(10,5,5,0.12), rgba(10,5,5,0.28)), url('/Images/about1.jpeg');
+    background-size:cover;
+    background-position:center 30%;
+    background-repeat:no-repeat;
+    padding:150px 5vw 130px;
+  }
+  .pg-about .page-banner .breadcrumb,
+  .pg-about .page-banner .breadcrumb a,
+  .pg-about .page-banner .label,
+  .pg-about .page-banner h1,
+  .pg-about .page-banner .sub{
+    color:#ffffff !important;
+    text-shadow:0 2px 6px rgba(0,0,0,0.55), 0 1px 20px rgba(0,0,0,0.45);
+  }
+  .pg-about .page-banner .breadcrumb a{
+    opacity:0.9;
+  }
+
+  .pg-about .founder-block .img{
+    overflow:hidden;
+  }
+  .pg-about .founder-block .img img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:top center;
+    display:block;
+  }
+
+  .pg-about .editorial-photo{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:20px;
+    padding:60px 5vw;
+  }
+  .pg-about .editorial-photo figure{
+    margin:0;
+    overflow:hidden;
+  }
+  .pg-about .editorial-photo img{
+    width:100%;
+    height:600px;
+    object-fit:cover;
+    object-position:top center;
+    display:block;
+  }
+  @media (max-width:800px){
+    .pg-about .editorial-photo{
+      grid-template-columns:1fr;
+    }
+    .pg-about .editorial-photo img{
+      height:420px;
+    }
+  }
+
+  .pg-about .press-strip{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:center;
+    gap:48px;
+    padding:44px 5vw;
+    border-bottom:1px solid rgba(0,0,0,0.08);
+  }
+  .pg-about .press-strip span{
+    font-family:'Archivo Expanded', sans-serif;
+    font-weight:500;
+    font-size:13px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    opacity:0.45;
+  }
+
+  .pg-about .pull-quote{
+    padding:100px 12vw;
+    text-align:center;
+    border-bottom:1px solid rgba(0,0,0,0.08);
+  }
+  .pg-about .pull-quote p{
+    font-family:'Bodoni Moda', serif;
+    font-style:italic;
+    font-weight:400;
+    font-size:clamp(24px, 3vw, 38px);
+    line-height:1.4;
+    max-width:820px;
+    margin:0 auto;
+  }
+  .pg-about .pull-quote span{
+    display:block;
+    margin-top:24px;
+    font-family:'Inter', sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    opacity:0.5;
+  }
+
+  .pg-about .shop-cta{
+    text-align:center;
+    padding:90px 5vw;
+    border-bottom:none;
+  }
+  .pg-about .shop-cta h2{
+    margin-bottom:28px;
+  }
+  .pg-about .shop-cta a.btn-primary{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:16px 34px;
+    font-family:'Archivo Expanded', sans-serif;
+    font-size:13px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    text-decoration:none;
+    color:#fff;
+    background:#4D0909;
+    transition:opacity .3s ease;
+  }
+  .pg-about .shop-cta a.btn-primary:hover{
+    opacity:0.85;
+  }

@@ -1,0 +1,18 @@
+/* account menu + form error styles (were injected by the old auth.js) */
+.user-menu{ position:relative; display:flex; align-items:center; }
+.user-name-btn{ background:none; border:0; cursor:pointer; color:inherit; max-width:150px; overflow:hidden; text-overflow:ellipsis; }
+.user-name-btn::after{ content:" ▾"; font-size:0.7em; }
+.user-dropdown{
+  position:absolute; right:0; top:calc(100% + 10px); z-index:400; width:280px; max-width:calc(100vw - 32px);
+  padding:20px 22px; background:#FFFCF6; color:#4D0909; text-align:left;
+  border:1px solid rgba(77,9,9,0.16); box-shadow:0 18px 40px rgba(77,9,9,0.18);
+}
+.user-dropdown[hidden]{ display:none; }
+.user-dropdown h4{ margin:0 0 14px; font-family:'Bodoni Moda', serif; font-style:italic; font-weight:500; font-size:1.2rem; overflow-wrap:anywhere; }
+.user-dropdown dl{ margin:0; display:grid; gap:10px; }
+.user-dropdown dt{ font-family:'Archivo Expanded', sans-serif; font-size:0.58rem; letter-spacing:0.14em; text-transform:uppercase; opacity:0.55; }
+.user-dropdown dd{ margin:2px 0 0; font-size:0.88rem; line-height:1.5; overflow-wrap:anywhere; }
+.user-dropdown .ud-empty{ font-size:0.82rem; opacity:0.7; line-height:1.5; }
+.auth-field.invalid input{ border-bottom-color:#b3261e !important; }
+.auth-field .err{ color:#b3261e !important; }
+.auth-field .hint{ display:block; margin-top:6px; font-size:0.7rem; opacity:0.6; line-height:1.4; }
